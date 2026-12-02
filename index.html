@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Colonia Ares</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Schermata di caricamento: visibile subito, prima che arrivino script e stili del gioco */
+      #loading { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 40%, #3a160b, #120604 70%); color: #f6e9df; font-family: system-ui, sans-serif; transition: opacity 0.6s; }
+      #loading.done { opacity: 0; pointer-events: none; }
+      #loading .ld { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+      #loading .ld-title { font-family: 'Orbitron', system-ui, sans-serif; font-weight: 900; letter-spacing: 6px; font-size: 26px; }
+      #loading .ld-sub { font-size: 13px; color: #c7a896; letter-spacing: 1px; }
+      #loading .ld-bar { width: 220px; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.1); overflow: hidden; }
+      #loading .ld-bar div { width: 40%; height: 100%; background: #ff8a3d; animation: ld 1.2s ease-in-out infinite; }
+      @keyframes ld { 0% { transform: translateX(-100%); } 100% { transform: translateX(250%); } }
+      @media (prefers-reduced-motion: reduce) { #loading .ld-bar div { animation: none; width: 100%; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DYwZ-ww9.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-DFZShw8U.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-DFNgkAWl.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DFQgzmWr.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="ui"></div>
+    <div id="loading"><div class="ld"><div class="ld-title">COLONIA ARES</div><div class="ld-bar"><div></div></div><div class="ld-sub" id="loading-text">Preparazione del terreno marziano…</div></div></div>
+  </body>
+</html>
